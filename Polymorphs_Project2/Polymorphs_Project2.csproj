@@ -46,6 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="classes\FileManager.cs" />
+    <Compile Include="classes\Fridge.cs" />
+    <Compile Include="classes\HomeAppliance.cs" />
+    <Compile Include="classes\Stove.cs" />
+    <Compile Include="classes\TV.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
