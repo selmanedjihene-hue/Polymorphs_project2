@@ -1,0 +1,12 @@
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.exe.config
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.exe
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.pdb
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.AssemblyReference.cache
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form1.resources
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form2.resources
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Properties.Resources.resources
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.GenerateResource.cache
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.CoreCompileInputs.cache
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.exe
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.pdb
+C:\Users\amiks\Desktop\Polymorphs_Project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form3.resources
