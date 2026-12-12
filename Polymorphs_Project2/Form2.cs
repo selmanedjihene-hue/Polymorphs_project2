@@ -8,6 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+using Polymorphs_Project2.classes;
 namespace Polymorphs_Project2
 {
     public partial class Form2 : Form
