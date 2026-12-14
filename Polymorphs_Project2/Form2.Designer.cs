@@ -35,6 +35,18 @@
             this.lst_products = new System.Windows.Forms.ListBox();
             this.grp_info = new System.Windows.Forms.GroupBox();
             this.lbl_ShowProduct = new System.Windows.Forms.Label();
+            this.lbl_idTitle = new System.Windows.Forms.Label();
+            this.lbl_brandTitle = new System.Windows.Forms.Label();
+            this.lbl_modelTitle = new System.Windows.Forms.Label();
+            this.lbl_priceTitle = new System.Windows.Forms.Label();
+            this.lbl_idValue = new System.Windows.Forms.Label();
+            this.lbl_brandValue = new System.Windows.Forms.Label();
+            this.lbl_modelValue = new System.Windows.Forms.Label();
+            this.lbl_priceValue = new System.Windows.Forms.Label();
+            this.lbl_extra1 = new System.Windows.Forms.Label();
+            this.lbl_extra2 = new System.Windows.Forms.Label();
+            this.lbl_extra3 = new System.Windows.Forms.Label();
+            this.grp_info.SuspendLayout();
             this.SuspendLayout();
             // 
             // btn_MainMenu
@@ -94,6 +106,17 @@
             // 
             // grp_info
             // 
+            this.grp_info.Controls.Add(this.lbl_extra3);
+            this.grp_info.Controls.Add(this.lbl_extra2);
+            this.grp_info.Controls.Add(this.lbl_extra1);
+            this.grp_info.Controls.Add(this.lbl_priceValue);
+            this.grp_info.Controls.Add(this.lbl_modelValue);
+            this.grp_info.Controls.Add(this.lbl_brandValue);
+            this.grp_info.Controls.Add(this.lbl_idValue);
+            this.grp_info.Controls.Add(this.lbl_priceTitle);
+            this.grp_info.Controls.Add(this.lbl_modelTitle);
+            this.grp_info.Controls.Add(this.lbl_brandTitle);
+            this.grp_info.Controls.Add(this.lbl_idTitle);
             this.grp_info.Font = new System.Drawing.Font("Microsoft Tai Le", 7.875F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.grp_info.Location = new System.Drawing.Point(582, 215);
             this.grp_info.Name = "grp_info";
@@ -113,6 +136,105 @@
             this.lbl_ShowProduct.TabIndex = 6;
             this.lbl_ShowProduct.Text = "Show Product";
             // 
+            // lbl_idTitle
+            // 
+            this.lbl_idTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_idTitle.Location = new System.Drawing.Point(30, 60);
+            this.lbl_idTitle.Name = "lbl_idTitle";
+            this.lbl_idTitle.Size = new System.Drawing.Size(130, 40);
+            this.lbl_idTitle.TabIndex = 0;
+            this.lbl_idTitle.Text = "ID";
+            // 
+            // lbl_brandTitle
+            // 
+            this.lbl_brandTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_brandTitle.Location = new System.Drawing.Point(30, 160);
+            this.lbl_brandTitle.Name = "lbl_brandTitle";
+            this.lbl_brandTitle.Size = new System.Drawing.Size(130, 40);
+            this.lbl_brandTitle.TabIndex = 1;
+            this.lbl_brandTitle.Text = "Brand";
+            // 
+            // lbl_modelTitle
+            // 
+            this.lbl_modelTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_modelTitle.Location = new System.Drawing.Point(30, 260);
+            this.lbl_modelTitle.Name = "lbl_modelTitle";
+            this.lbl_modelTitle.Size = new System.Drawing.Size(130, 40);
+            this.lbl_modelTitle.TabIndex = 2;
+            this.lbl_modelTitle.Text = "Model";
+            // 
+            // lbl_priceTitle
+            // 
+            this.lbl_priceTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_priceTitle.Location = new System.Drawing.Point(30, 360);
+            this.lbl_priceTitle.Name = "lbl_priceTitle";
+            this.lbl_priceTitle.Size = new System.Drawing.Size(130, 40);
+            this.lbl_priceTitle.TabIndex = 3;
+            this.lbl_priceTitle.Text = "Price";
+            // 
+            // lbl_idValue
+            // 
+            this.lbl_idValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_idValue.Location = new System.Drawing.Point(170, 60);
+            this.lbl_idValue.Name = "lbl_idValue";
+            this.lbl_idValue.Size = new System.Drawing.Size(220, 40);
+            this.lbl_idValue.TabIndex = 4;
+            this.lbl_idValue.Text = "";
+            // 
+            // lbl_brandValue
+            // 
+            this.lbl_brandValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_brandValue.Location = new System.Drawing.Point(170, 160);
+            this.lbl_brandValue.Name = "lbl_brandValue";
+            this.lbl_brandValue.Size = new System.Drawing.Size(220, 40);
+            this.lbl_brandValue.TabIndex = 5;
+            this.lbl_brandValue.Text = "";
+            // 
+            // lbl_modelValue
+            // 
+            this.lbl_modelValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_modelValue.Location = new System.Drawing.Point(170, 260);
+            this.lbl_modelValue.Name = "lbl_modelValue";
+            this.lbl_modelValue.Size = new System.Drawing.Size(220, 40);
+            this.lbl_modelValue.TabIndex = 6;
+            this.lbl_modelValue.Text = "";
+            // 
+            // lbl_priceValue
+            // 
+            this.lbl_priceValue.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_priceValue.Location = new System.Drawing.Point(170, 360);
+            this.lbl_priceValue.Name = "lbl_priceValue";
+            this.lbl_priceValue.Size = new System.Drawing.Size(220, 40);
+            this.lbl_priceValue.TabIndex = 7;
+            this.lbl_priceValue.Text = "";
+            // 
+            // lbl_extra1
+            // 
+            this.lbl_extra1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_extra1.Location = new System.Drawing.Point(400, 60);
+            this.lbl_extra1.Name = "lbl_extra1";
+            this.lbl_extra1.Size = new System.Drawing.Size(330, 40);
+            this.lbl_extra1.TabIndex = 8;
+            this.lbl_extra1.Text = "";
+            // 
+            // lbl_extra2
+            // 
+            this.lbl_extra2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_extra2.Location = new System.Drawing.Point(400, 160);
+            this.lbl_extra2.Name = "lbl_extra2";
+            this.lbl_extra2.Size = new System.Drawing.Size(330, 40);
+            this.lbl_extra2.TabIndex = 9;
+            this.lbl_extra2.Text = "";
+            // 
+            // lbl_extra3
+            // 
+            this.lbl_extra3.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_extra3.Location = new System.Drawing.Point(400, 260);
+            this.lbl_extra3.Name = "lbl_extra3";
+            this.lbl_extra3.Size = new System.Drawing.Size(330, 40);
+            this.lbl_extra3.TabIndex = 10;
+            this.lbl_extra3.Text = "";
+            // 
             // Form2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
@@ -129,6 +251,7 @@
             this.Name = "Form2";
             this.SizeGripStyle = System.Windows.Forms.SizeGripStyle.Hide;
             this.Text = "Form2";
+            this.grp_info.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -143,5 +266,16 @@
         private System.Windows.Forms.ListBox lst_products;
         private System.Windows.Forms.GroupBox grp_info;
         private System.Windows.Forms.Label lbl_ShowProduct;
+        private System.Windows.Forms.Label lbl_idTitle;
+        private System.Windows.Forms.Label lbl_brandTitle;
+        private System.Windows.Forms.Label lbl_modelTitle;
+        private System.Windows.Forms.Label lbl_priceTitle;
+        private System.Windows.Forms.Label lbl_idValue;
+        private System.Windows.Forms.Label lbl_brandValue;
+        private System.Windows.Forms.Label lbl_modelValue;
+        private System.Windows.Forms.Label lbl_priceValue;
+        private System.Windows.Forms.Label lbl_extra1;
+        private System.Windows.Forms.Label lbl_extra2;
+        private System.Windows.Forms.Label lbl_extra3;
     }
 }

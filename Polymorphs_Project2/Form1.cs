@@ -15,6 +15,7 @@ namespace Polymorphs_Project2
         public Form1()
         {
             InitializeComponent();
+            this.FormClosed += CloseProgram;
         }
 
         private void btn_AddProducts_Click(object sender, EventArgs e)
@@ -34,6 +35,16 @@ namespace Polymorphs_Project2
         private void btn_exit_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        // when a window is closed with X, close the whole program
+        // (other windows are only hidden, so they would keep running)
+        private void CloseProgram(object sender, FormClosedEventArgs e)
+        {
+            if (e.CloseReason == CloseReason.UserClosing)
+            {
+                Application.Exit();
+            }
         }
     }
 }

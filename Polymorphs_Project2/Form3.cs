@@ -28,8 +28,9 @@ namespace Polymorphs_Project2
         public Form3()
         {
             InitializeComponent();
+            this.FormClosed += CloseProgram;
 
-            SetProductPanelsVisible(false, false, false);
+            SetProductPanelsEnabled(false, false, false);
 
             btn_proceeed.Click += btn_proceeed_Click;
             btn_addtv.Click += btn_addtv_Click;
@@ -44,11 +45,11 @@ namespace Polymorphs_Project2
             MessageBox.Show(productName + " Added to the Products!");
         }
 
-        private void SetProductPanelsVisible(bool showTv, bool showFridge, bool showStove)
+        private void SetProductPanelsEnabled(bool showTv, bool showFridge, bool showStove)
         {
-            grpB_Addtv.Visible = showTv;
-            grpB_AddFridge.Visible = showFridge;
-            grpB_AddStove.Visible = showStove;
+            grpB_Addtv.Enabled = showTv;
+            grpB_AddFridge.Enabled = showFridge;
+            grpB_AddStove.Enabled = showStove;
         }
 
         private void btn_proceeed_Click(object sender, EventArgs e)
@@ -65,13 +66,13 @@ namespace Polymorphs_Project2
                 switch (selectedType)
                 {
                     case ApplianceType.TV:
-                        SetProductPanelsVisible(true, false, false);
+                        SetProductPanelsEnabled(true, false, false);
                         break;
                     case ApplianceType.Fridge:
-                        SetProductPanelsVisible(false, true, false);
+                        SetProductPanelsEnabled(false, true, false);
                         break;
                     case ApplianceType.Stove:
-                        SetProductPanelsVisible(false, false, true);
+                        SetProductPanelsEnabled(false, false, true);
                         break;
                 }
             }
@@ -182,6 +183,16 @@ namespace Polymorphs_Project2
 
         private void checkBox_gas_CheckedChanged(object sender, EventArgs e)
         {
+        }
+
+        // when a window is closed with X, close the whole program
+        // (other windows are only hidden, so they would keep running)
+        private void CloseProgram(object sender, FormClosedEventArgs e)
+        {
+            if (e.CloseReason == CloseReason.UserClosing)
+            {
+                Application.Exit();
+            }
         }
     }
 }
