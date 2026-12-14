@@ -1,4 +1,5 @@
-﻿using System;
+
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -22,7 +23,7 @@ namespace Polymorphs_Project2
     {
         private readonly FileManager fileManager = new FileManager();
 
-        // Événement basé sur EventHandler (notion du syllabus) déclenché après sauvegarde
+        // Event triggered after a product is successfully saved
         public event EventHandler<string> ProductAdded;
 
         public Form3()
@@ -57,7 +58,9 @@ namespace Polymorphs_Project2
             try
             {
                 string selected = comboBox_type.SelectedItem?.ToString();
-                if (string.IsNullOrWhiteSpace(selected) || !Enum.TryParse(selected, out ApplianceType selectedType))
+
+                if (string.IsNullOrWhiteSpace(selected) ||
+                    !Enum.TryParse(selected, out ApplianceType selectedType))
                 {
                     MessageBox.Show("Please select a valid product type (TV, Fridge, or Stove).");
                     return;
@@ -68,9 +71,11 @@ namespace Polymorphs_Project2
                     case ApplianceType.TV:
                         SetProductPanelsEnabled(true, false, false);
                         break;
+
                     case ApplianceType.Fridge:
                         SetProductPanelsEnabled(false, true, false);
                         break;
+
                     case ApplianceType.Stove:
                         SetProductPanelsEnabled(false, false, true);
                         break;
@@ -101,8 +106,10 @@ namespace Polymorphs_Project2
                     checkBox1.Checked
                 );
 
-                fileManager.SaveProduct(tv);
-                ProductAdded?.Invoke(this, "TV");
+                if (fileManager.SaveProduct(tv))
+                {
+                    ProductAdded?.Invoke(this, "TV");
+                }
             }
             catch (Exception ex)
             {
@@ -129,8 +136,10 @@ namespace Polymorphs_Project2
                     int.Parse(textBox_noise.Text)
                 );
 
-                fileManager.SaveProduct(fridge);
-                ProductAdded?.Invoke(this, "Fridge");
+                if (fileManager.SaveProduct(fridge))
+                {
+                    ProductAdded?.Invoke(this, "Fridge");
+                }
             }
             catch (Exception ex)
             {
@@ -157,8 +166,10 @@ namespace Polymorphs_Project2
                     checkBox_oven.Checked
                 );
 
-                fileManager.SaveProduct(stove);
-                ProductAdded?.Invoke(this, "Stove");
+                if (fileManager.SaveProduct(stove))
+                {
+                    ProductAdded?.Invoke(this, "Stove");
+                }
             }
             catch (Exception ex)
             {
@@ -185,8 +196,7 @@ namespace Polymorphs_Project2
         {
         }
 
-        // when a window is closed with X, close the whole program
-        // (other windows are only hidden, so they would keep running)
+        // When a window is closed with X, close the whole program
         private void CloseProgram(object sender, FormClosedEventArgs e)
         {
             if (e.CloseReason == CloseReason.UserClosing)
