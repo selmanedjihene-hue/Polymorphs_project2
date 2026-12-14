@@ -1,15 +1,21 @@
-﻿using System;
+
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+
 namespace Polymorphs_Project2.classes
 {
     internal class FileManager
     {
-        private string filePath = "products.txt";
+        private readonly string filePath = Path.Combine(
+            AppDomain.CurrentDomain.BaseDirectory,
+            "products.txt"
+        );
+
         public FileManager()
         {
             if (!File.Exists(filePath))
@@ -17,10 +23,16 @@ namespace Polymorphs_Project2.classes
                 File.Create(filePath).Close();
             }
         }
-        public void SaveProduct(HomeAppliance product)
+
+        public bool SaveProduct(HomeAppliance product)
         {
             try
             {
+                if (product == null)
+                {
+                    throw new ArgumentNullException(nameof(product));
+                }
+
                 string productData = "";
 
                 if (product is TV)
@@ -54,23 +66,21 @@ namespace Polymorphs_Project2.classes
                     throw new Exception("Unknown product type");
                 }
 
-                FileStream fs = new FileStream(
-                    filePath, FileMode.Append, FileAccess.Write);
+                using (StreamWriter writer = new StreamWriter(filePath, true))
+                {
+                    writer.WriteLine(productData);
+                    writer.Flush();
+                }
 
-                StreamWriter sw = new StreamWriter(fs);
-
-                sw.WriteLine(productData);
-
-                sw.Close();
-                fs.Close();
+                return true;
             }
             catch (Exception ex)
             {
                 MessageBox.Show("Error saving product: " + ex.Message);
+                return false;
             }
         }
 
-        
         public List<HomeAppliance> LoadProducts()
         {
             List<HomeAppliance> products = new List<HomeAppliance>();
