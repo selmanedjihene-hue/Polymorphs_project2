@@ -1,4 +1,5 @@
-﻿namespace Polymorphs_Project2
+
+namespace Polymorphs_Project2
 {
     partial class Form1
     {
@@ -44,7 +45,7 @@
             this.lbl_name.Name = "lbl_name";
             this.lbl_name.Size = new System.Drawing.Size(400, 37);
             this.lbl_name.TabIndex = 0;
-            this.lbl_name.Text = "My Home Applicant Shop";
+            this.lbl_name.Text = "My Home Appliance Shop";
             // 
             // lbl_ourgroup
             // 
@@ -116,7 +117,6 @@
             this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion
@@ -129,4 +129,3 @@
         private System.Windows.Forms.Button btn_exit;
     }
 }
-
