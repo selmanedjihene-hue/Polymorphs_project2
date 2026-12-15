@@ -35,3 +35,15 @@ C:\Users\user\Documents\GitHub\Polymorphs_project2\Polymorphs_Project2\obj\Debug
 C:\Users\user\Documents\GitHub\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.CoreCompileInputs.cache
 C:\Users\user\Documents\GitHub\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.exe
 C:\Users\user\Documents\GitHub\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.pdb
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form1.resources
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form2.resources
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Form3.resources
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.Properties.Resources.resources
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.exe
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\obj\Debug\Polymorphs_Project2.pdb
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.exe.config
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.exe
+C:\Users\DELL\source\repos\Polymorphs_project2\Polymorphs_Project2\bin\Debug\Polymorphs_Project2.pdb

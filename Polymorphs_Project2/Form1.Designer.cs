@@ -41,28 +41,32 @@ namespace Polymorphs_Project2
             // 
             this.lbl_name.AutoSize = true;
             this.lbl_name.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_name.Location = new System.Drawing.Point(103, 78);
+            this.lbl_name.Location = new System.Drawing.Point(77, 62);
+            this.lbl_name.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_name.Name = "lbl_name";
-            this.lbl_name.Size = new System.Drawing.Size(400, 37);
+            this.lbl_name.Size = new System.Drawing.Size(305, 29);
             this.lbl_name.TabIndex = 0;
-            this.lbl_name.Text = "My Home Appliance Shop";
+            this.lbl_name.Text = "My Home Applicant Shop";
+            this.lbl_name.Click += new System.EventHandler(this.lbl_name_Click);
             // 
             // lbl_ourgroup
             // 
             this.lbl_ourgroup.AutoSize = true;
             this.lbl_ourgroup.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_ourgroup.Location = new System.Drawing.Point(105, 611);
+            this.lbl_ourgroup.Location = new System.Drawing.Point(79, 489);
+            this.lbl_ourgroup.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_ourgroup.Name = "lbl_ourgroup";
-            this.lbl_ourgroup.Size = new System.Drawing.Size(398, 29);
+            this.lbl_ourgroup.Size = new System.Drawing.Size(303, 22);
             this.lbl_ourgroup.TabIndex = 1;
             this.lbl_ourgroup.Text = "Developed by Group Polymorphs";
             // 
             // btn_AddProducts
             // 
             this.btn_AddProducts.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_AddProducts.Location = new System.Drawing.Point(110, 240);
+            this.btn_AddProducts.Location = new System.Drawing.Point(82, 192);
+            this.btn_AddProducts.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btn_AddProducts.Name = "btn_AddProducts";
-            this.btn_AddProducts.Size = new System.Drawing.Size(393, 66);
+            this.btn_AddProducts.Size = new System.Drawing.Size(295, 53);
             this.btn_AddProducts.TabIndex = 2;
             this.btn_AddProducts.Text = "Add Products";
             this.btn_AddProducts.UseVisualStyleBackColor = true;
@@ -72,18 +76,20 @@ namespace Polymorphs_Project2
             // 
             this.lbl_menu.AutoSize = true;
             this.lbl_menu.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_menu.Location = new System.Drawing.Point(204, 157);
+            this.lbl_menu.Location = new System.Drawing.Point(153, 126);
+            this.lbl_menu.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl_menu.Name = "lbl_menu";
-            this.lbl_menu.Size = new System.Drawing.Size(183, 37);
+            this.lbl_menu.Size = new System.Drawing.Size(140, 29);
             this.lbl_menu.TabIndex = 3;
             this.lbl_menu.Text = "Main Menu";
             // 
             // btn_SeeProducts
             // 
             this.btn_SeeProducts.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_SeeProducts.Location = new System.Drawing.Point(110, 346);
+            this.btn_SeeProducts.Location = new System.Drawing.Point(82, 277);
+            this.btn_SeeProducts.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btn_SeeProducts.Name = "btn_SeeProducts";
-            this.btn_SeeProducts.Size = new System.Drawing.Size(393, 66);
+            this.btn_SeeProducts.Size = new System.Drawing.Size(295, 53);
             this.btn_SeeProducts.TabIndex = 4;
             this.btn_SeeProducts.Text = "See Products";
             this.btn_SeeProducts.UseVisualStyleBackColor = true;
@@ -92,9 +98,10 @@ namespace Polymorphs_Project2
             // btn_exit
             // 
             this.btn_exit.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.875F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_exit.Location = new System.Drawing.Point(110, 496);
+            this.btn_exit.Location = new System.Drawing.Point(82, 397);
+            this.btn_exit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btn_exit.Name = "btn_exit";
-            this.btn_exit.Size = new System.Drawing.Size(393, 66);
+            this.btn_exit.Size = new System.Drawing.Size(295, 53);
             this.btn_exit.TabIndex = 5;
             this.btn_exit.Text = "Exit";
             this.btn_exit.UseVisualStyleBackColor = true;
@@ -102,10 +109,10 @@ namespace Polymorphs_Project2
             // 
             // Form1
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
-            this.ClientSize = new System.Drawing.Size(621, 670);
+            this.ClientSize = new System.Drawing.Size(466, 536);
             this.Controls.Add(this.btn_exit);
             this.Controls.Add(this.btn_SeeProducts);
             this.Controls.Add(this.lbl_menu);
@@ -113,10 +120,12 @@ namespace Polymorphs_Project2
             this.Controls.Add(this.lbl_ourgroup);
             this.Controls.Add(this.lbl_name);
             this.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "Form1";
             this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         #endregion

@@ -11,28 +11,18 @@ namespace Polymorphs_Project2.classes
 {
     internal class FileManager
     {
-        private readonly string filePath = Path.Combine(
-            AppDomain.CurrentDomain.BaseDirectory,
-            "products.txt"
-        );
+        string filePath = "products.txt";
 
         public FileManager()
         {
-            if (!File.Exists(filePath))
-            {
-                File.Create(filePath).Close();
-            }
+            FileStream fs = new FileStream(filePath, FileMode.OpenOrCreate);
+            fs.Close();
         }
 
         public bool SaveProduct(HomeAppliance product)
         {
             try
             {
-                if (product == null)
-                {
-                    throw new ArgumentNullException(nameof(product));
-                }
-
                 string productData = "";
 
                 if (product is TV)
@@ -61,16 +51,14 @@ namespace Polymorphs_Project2.classes
                         stove.price + "|" + stove.num_heaters + "|" +
                         stove.gas + "|" + stove.oven;
                 }
-                else
-                {
-                    throw new Exception("Unknown product type");
-                }
 
-                using (StreamWriter writer = new StreamWriter(filePath, true))
-                {
-                    writer.WriteLine(productData);
-                    writer.Flush();
-                }
+                FileStream fs = new FileStream(filePath, FileMode.Append);
+                StreamWriter sw = new StreamWriter(fs);
+
+                sw.WriteLine(productData);
+
+                sw.Close();
+                fs.Close();
 
                 return true;
             }
@@ -87,9 +75,7 @@ namespace Polymorphs_Project2.classes
 
             try
             {
-                FileStream fs = new FileStream(
-                    filePath, FileMode.Open, FileAccess.Read);
-
+                FileStream fs = new FileStream(filePath, FileMode.Open);
                 StreamReader sr = new StreamReader(fs);
 
                 string line;
@@ -98,37 +84,41 @@ namespace Polymorphs_Project2.classes
                 {
                     string[] data = line.Split('|');
 
-                    if (data.Length != 8)
+                    if (data.Length == 8)
                     {
-                        continue;
-                    }
+                        if (data[0] == "TV")
+                        {
+                            TV tv = new TV(
+                                "TV", data[1], data[2], data[3],
+                                Convert.ToDouble(data[4]),
+                                Convert.ToDouble(data[5]),
+                                Convert.ToDouble(data[6]),
+                                Convert.ToBoolean(data[7]));
 
-                    if (data[0] == "TV")
-                    {
-                        TV tv = new TV(
-                            "TV", data[1], data[2], data[3],
-                            int.Parse(data[4]), int.Parse(data[5]),
-                            int.Parse(data[6]), bool.Parse(data[7]));
+                            products.Add(tv);
+                        }
+                        else if (data[0] == "Fridge")
+                        {
+                            Fridge fridge = new Fridge(
+                                "Fridge", data[1], data[2], data[3],
+                                Convert.ToDouble(data[4]),
+                                Convert.ToDouble(data[5]),
+                                data[6],
+                                Convert.ToDouble(data[7]));
 
-                        products.Add(tv);
-                    }
-                    else if (data[0] == "Fridge")
-                    {
-                        Fridge fridge = new Fridge(
-                            "Fridge", data[1], data[2], data[3],
-                            int.Parse(data[4]), int.Parse(data[5]),
-                            data[6], int.Parse(data[7]));
+                            products.Add(fridge);
+                        }
+                        else if (data[0] == "Stove")
+                        {
+                            Stove stove = new Stove(
+                                "Stove", data[1], data[2], data[3],
+                                Convert.ToDouble(data[4]),
+                                Convert.ToInt32(data[5]),
+                                Convert.ToBoolean(data[6]),
+                                Convert.ToBoolean(data[7]));
 
-                        products.Add(fridge);
-                    }
-                    else if (data[0] == "Stove")
-                    {
-                        Stove stove = new Stove(
-                            "Stove", data[1], data[2], data[3],
-                            int.Parse(data[4]), int.Parse(data[5]),
-                            bool.Parse(data[6]), bool.Parse(data[7]));
-
-                        products.Add(stove);
+                            products.Add(stove);
+                        }
                     }
                 }
 
@@ -144,3 +134,4 @@ namespace Polymorphs_Project2.classes
         }
     }
 }
+

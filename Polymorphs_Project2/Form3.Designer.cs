@@ -381,7 +381,7 @@
             this.textBox_respondtime.Name = "textBox_respondtime";
             this.textBox_respondtime.Size = new System.Drawing.Size(139, 44);
             this.textBox_respondtime.TabIndex = 17;
-            this.textBox_respondtime.TextChanged += new System.EventHandler(this.textBox_respondtime_TextChanged);
+           
             // 
             // textBox_capacity
             // 
@@ -436,7 +436,7 @@
             this.checkBox_gas.TabIndex = 21;
             this.checkBox_gas.Text = "Gas";
             this.checkBox_gas.UseVisualStyleBackColor = true;
-            this.checkBox_gas.CheckedChanged += new System.EventHandler(this.checkBox_gas_CheckedChanged);
+            
             // 
             // Form3
             // 

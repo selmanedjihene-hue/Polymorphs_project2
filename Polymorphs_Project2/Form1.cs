@@ -46,5 +46,10 @@ namespace Polymorphs_Project2
                 Application.Exit();
             }
         }
+
+        private void lbl_name_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

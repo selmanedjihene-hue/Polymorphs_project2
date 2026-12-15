@@ -8,11 +8,12 @@ namespace Polymorphs_Project2.classes
 {
     internal class TV : HomeAppliance
     {
-        public int size { get; set; }
-        public int respond_time { get; set; }
+        public double size { get; set; }
+        public double respond_time { get; set; }
         
         public Boolean smart { get; set; }
-        public TV(string applianceType, string id, string model, string brand, int price, int size, int respond_time, Boolean smart): 
+        public TV(string applianceType, string id, string model, string brand, double price, double size,
+            double respond_time, Boolean smart): 
             base(applianceType, id, model, brand, price)
         {
 

@@ -9,24 +9,24 @@ namespace Polymorphs_Project2.classes
 {
     internal class HomeAppliance
     {
-        
-        
-            public string applianceType { get; set; }
-            public string id { get; set; }
-            public string model { get; set; }
-            public string brand { get; set; }
-            public int price { get; set; }
 
 
-            public HomeAppliance(string applianceType, string id, string model, string brand, int price)
-            {
-                this.applianceType = applianceType;
-                this.id = id;
-                this.model = model;
-                this.brand = brand;
-                this.price = price;
-            }
-                
+        public string applianceType { get; set; }
+        public string id { get; set; }
+        public string model { get; set; }
+        public string brand { get; set; }
+        public double price { get; set; }
+
+        public HomeAppliance(string applianceType, string id,
+            string model, string brand, double price)
+        {
+            this.applianceType = applianceType;
+            this.id = id;
+            this.model = model;
+            this.brand = brand;
+            this.price = price;
+        }
+
 
 
     }
