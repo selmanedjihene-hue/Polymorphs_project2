@@ -15,12 +15,12 @@ namespace Polymorphs_Project2
     {
         private readonly FileManager fileManager = new FileManager();
 
-        // separate list for each product type
+        
         private List<TV> tvList = new List<TV>();
         private List<Fridge> fridgeList = new List<Fridge>();
         private List<Stove> stoveList = new List<Stove>();
 
-        // type that is shown in the listBox right now
+        
         private string shownType = "";
 
         public Form2()
@@ -43,7 +43,7 @@ namespace Polymorphs_Project2
                     return;
                 }
 
-                // read the file and put every product into its own list
+                
                 List<HomeAppliance> allProducts = fileManager.LoadProducts();
                 tvList.Clear();
                 fridgeList.Clear();
@@ -144,7 +144,7 @@ namespace Polymorphs_Project2
             }
         }
 
-        // shows the fields that every product has (from the base class)
+        
         private void ShowGeneralInfo(HomeAppliance product)
         {
             lbl_idValue.Text = product.id;
@@ -175,8 +175,7 @@ namespace Polymorphs_Project2
             this.Hide();
         }
 
-        // when a window is closed with X, close the whole program
-        // (other windows are only hidden, so they would keep running)
+        
         private void CloseProgram(object sender, FormClosedEventArgs e)
         {
             if (e.CloseReason == CloseReason.UserClosing)
