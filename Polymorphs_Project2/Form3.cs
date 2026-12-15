@@ -89,6 +89,13 @@ namespace Polymorphs_Project2
         {
             try
             {
+                if(textBox_electricity.Text == "" )
+                    
+                    
+                {
+                    MessageBox.Show("Error adding Fridge: Please fill in all fields.");
+                    return;
+                }
 
                 Fridge fridge = new Fridge(
                     "Fridge",
@@ -117,17 +124,7 @@ namespace Polymorphs_Project2
         {
             try
             {
-                if (textBox_id.Text == "" ||
-                    textBox_model.Text == "" ||
-                    textBox_brand.Text == "" ||
-                    textBox_price.Text == "" ||
-                    textBox_capacity.Text == "" ||
-                    textBox_electricity.Text == "" ||
-                    textBox_noise.Text == "")
-                {
-                    MessageBox.Show("Error adding Fridge: Please fill in all fields.");
-                    return;
-                }
+                
                 Stove stove = new Stove(
                     "Stove",
                     textBox_id.Text,
